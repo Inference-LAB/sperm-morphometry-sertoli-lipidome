@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, extracted morphometric tables, or analytical code, please cite the accompanying study."
+title: "Sub-Compartmental Geometric Morphometry, Fluctuating Asymmetry, and Sertoli-Lipidome Determinants of Human Spermatozoa: A Multi-Cohort Quantitative Study"
+type: software
+authors:
+  - family-names: "Ahmad"
+    given-names: "Khubaib"
+license: "MIT"
+repository-code: "https://github.com/Inference-LAB/sperm-morphometry-sertoli-lipidome"
+keywords:
+  - human spermatozoa
+  - elliptic fourier analysis
+  - fluctuating asymmetry
+  - docosahexaenoic acid
+  - sertoli cell
+  - reproductive anatomy

@@ -1,0 +1,73 @@
+Outcome,Predictor,Std_Beta,HC3_SE,p_val,Model_R2,Model_Adj_R2,Model_F_p,Max_VIF
+Cytoplasmic_Droplet_Pct,Age (years),-0.162,0.115,0.1576,0.082,-0.015,0.21067,2.01
+Cytoplasmic_Droplet_Pct,Body mass index (kg/m²),-0.02,0.108,0.8499,0.082,-0.015,0.21067,2.01
+Cytoplasmic_Droplet_Pct,Abstinence time(days),-0.113,0.177,0.5238,0.082,-0.015,0.21067,2.01
+Cytoplasmic_Droplet_Pct,Sperm_DHA_to_SFA,-0.029,0.139,0.8363,0.082,-0.015,0.21067,2.01
+Cytoplasmic_Droplet_Pct,Sperm_Serum_DHA_Ratio,0.026,0.129,0.8392,0.082,-0.015,0.21067,2.01
+Cytoplasmic_Droplet_Pct,InhibinB_to_FSH,-0.027,0.191,0.8888,0.082,-0.015,0.21067,2.01
+Cytoplasmic_Droplet_Pct,Log_Seminal_AMH,-0.054,0.136,0.6933,0.082,-0.015,0.21067,2.01
+Cytoplasmic_Droplet_Pct,FAI_T_to_SHBG,0.077,0.113,0.4954,0.082,-0.015,0.21067,2.01
+Midpiece_Neck_Defects_Pct,Age (years),-0.221,0.139,0.1112,0.12,0.026,0.13232,2.01
+Midpiece_Neck_Defects_Pct,Body mass index (kg/m²),0.216,0.122,0.077,0.12,0.026,0.13232,2.01
+Midpiece_Neck_Defects_Pct,Abstinence time(days),0.016,0.142,0.9108,0.12,0.026,0.13232,2.01
+Midpiece_Neck_Defects_Pct,Sperm_DHA_to_SFA,-0.009,0.178,0.9616,0.12,0.026,0.13232,2.01
+Midpiece_Neck_Defects_Pct,Sperm_Serum_DHA_Ratio,-0.215,0.134,0.108,0.12,0.026,0.13232,2.01
+Midpiece_Neck_Defects_Pct,InhibinB_to_FSH,-0.001,0.116,0.9945,0.12,0.026,0.13232,2.01
+Midpiece_Neck_Defects_Pct,Log_Seminal_AMH,-0.051,0.122,0.6734,0.12,0.026,0.13232,2.01
+Midpiece_Neck_Defects_Pct,FAI_T_to_SHBG,0.06,0.181,0.7392,0.12,0.026,0.13232,2.01
+Head_Defects_Pct,Age (years),0.239,0.122,0.0504,0.178,0.09,0.08008,2.01
+Head_Defects_Pct,Body mass index (kg/m²),-0.098,0.152,0.5185,0.178,0.09,0.08008,2.01
+Head_Defects_Pct,Abstinence time(days),0.08,0.084,0.3397,0.178,0.09,0.08008,2.01
+Head_Defects_Pct,Sperm_DHA_to_SFA,-0.395,0.16,0.0138,0.178,0.09,0.08008,2.01
+Head_Defects_Pct,Sperm_Serum_DHA_Ratio,0.023,0.148,0.8775,0.178,0.09,0.08008,2.01
+Head_Defects_Pct,InhibinB_to_FSH,0.046,0.119,0.7006,0.178,0.09,0.08008,2.01
+Head_Defects_Pct,Log_Seminal_AMH,-0.014,0.111,0.9007,0.178,0.09,0.08008,2.01
+Head_Defects_Pct,FAI_T_to_SHBG,0.111,0.113,0.3239,0.178,0.09,0.08008,2.01
+Tail_Defects_Pct,Age (years),0.57,0.187,0.0024,0.463,0.406,0.0004,2.01
+Tail_Defects_Pct,Body mass index (kg/m²),0.043,0.115,0.7069,0.463,0.406,0.0004,2.01
+Tail_Defects_Pct,Abstinence time(days),0.374,0.188,0.047,0.463,0.406,0.0004,2.01
+Tail_Defects_Pct,Sperm_DHA_to_SFA,-0.321,0.123,0.0091,0.463,0.406,0.0004,2.01
+Tail_Defects_Pct,Sperm_Serum_DHA_Ratio,0.199,0.144,0.1668,0.463,0.406,0.0004,2.01
+Tail_Defects_Pct,InhibinB_to_FSH,0.124,0.124,0.3169,0.463,0.406,0.0004,2.01
+Tail_Defects_Pct,Log_Seminal_AMH,-0.217,0.112,0.0517,0.463,0.406,0.0004,2.01
+Tail_Defects_Pct,FAI_T_to_SHBG,0.167,0.139,0.2292,0.463,0.406,0.0004,2.01
+TZI,Age (years),0.195,0.142,0.1717,0.235,0.154,0.00053,2.01
+TZI,Body mass index (kg/m²),0.2,0.112,0.0744,0.235,0.154,0.00053,2.01
+TZI,Abstinence time(days),0.241,0.09,0.0072,0.235,0.154,0.00053,2.01
+TZI,Sperm_DHA_to_SFA,-0.215,0.163,0.1879,0.235,0.154,0.00053,2.01
+TZI,Sperm_Serum_DHA_Ratio,-0.016,0.167,0.9257,0.235,0.154,0.00053,2.01
+TZI,InhibinB_to_FSH,0.102,0.134,0.4471,0.235,0.154,0.00053,2.01
+TZI,Log_Seminal_AMH,-0.22,0.119,0.066,0.235,0.154,0.00053,2.01
+TZI,FAI_T_to_SHBG,0.179,0.164,0.2732,0.235,0.154,0.00053,2.01
+HDS_Pct,Age (years),-0.066,0.124,0.5951,0.138,0.046,0.25047,2.01
+HDS_Pct,Body mass index (kg/m²),-0.103,0.159,0.5177,0.138,0.046,0.25047,2.01
+HDS_Pct,Abstinence time(days),0.096,0.131,0.4628,0.138,0.046,0.25047,2.01
+HDS_Pct,Sperm_DHA_to_SFA,-0.296,0.126,0.0186,0.138,0.046,0.25047,2.01
+HDS_Pct,Sperm_Serum_DHA_Ratio,0.023,0.099,0.8156,0.138,0.046,0.25047,2.01
+HDS_Pct,InhibinB_to_FSH,-0.032,0.078,0.6777,0.138,0.046,0.25047,2.01
+HDS_Pct,Log_Seminal_AMH,0.053,0.111,0.6355,0.138,0.046,0.25047,2.01
+HDS_Pct,FAI_T_to_SHBG,0.202,0.125,0.1065,0.138,0.046,0.25047,2.01
+DFI_Pct,Age (years),0.412,0.152,0.0067,0.426,0.365,0.02654,2.01
+DFI_Pct,Body mass index (kg/m²),-0.029,0.159,0.8571,0.426,0.365,0.02654,2.01
+DFI_Pct,Abstinence time(days),0.459,0.337,0.1736,0.426,0.365,0.02654,2.01
+DFI_Pct,Sperm_DHA_to_SFA,-0.285,0.138,0.0387,0.426,0.365,0.02654,2.01
+DFI_Pct,Sperm_Serum_DHA_Ratio,0.185,0.192,0.3371,0.426,0.365,0.02654,2.01
+DFI_Pct,InhibinB_to_FSH,-0.021,0.069,0.7621,0.426,0.365,0.02654,2.01
+DFI_Pct,Log_Seminal_AMH,-0.158,0.163,0.333,0.426,0.365,0.02654,2.01
+DFI_Pct,FAI_T_to_SHBG,0.003,0.088,0.9711,0.426,0.365,0.02654,2.01
+Normal_Pct,Age (years),-0.222,0.133,0.0933,0.195,0.109,0.04131,2.01
+Normal_Pct,Body mass index (kg/m²),0.111,0.151,0.4613,0.195,0.109,0.04131,2.01
+Normal_Pct,Abstinence time(days),-0.055,0.087,0.5303,0.195,0.109,0.04131,2.01
+Normal_Pct,Sperm_DHA_to_SFA,0.363,0.159,0.0227,0.195,0.109,0.04131,2.01
+Normal_Pct,Sperm_Serum_DHA_Ratio,-0.015,0.14,0.9175,0.195,0.109,0.04131,2.01
+Normal_Pct,InhibinB_to_FSH,0.077,0.125,0.5379,0.195,0.109,0.04131,2.01
+Normal_Pct,Log_Seminal_AMH,0.016,0.108,0.8834,0.195,0.109,0.04131,2.01
+Normal_Pct,FAI_T_to_SHBG,-0.034,0.119,0.777,0.195,0.109,0.04131,2.01
+Prog_Motility_Pct,Age (years),-0.185,0.116,0.1115,0.358,0.289,2e-05,2.01
+Prog_Motility_Pct,Body mass index (kg/m²),-0.095,0.087,0.2776,0.358,0.289,2e-05,2.01
+Prog_Motility_Pct,Abstinence time(days),-0.133,0.099,0.1775,0.358,0.289,2e-05,2.01
+Prog_Motility_Pct,Sperm_DHA_to_SFA,0.459,0.143,0.0013,0.358,0.289,2e-05,2.01
+Prog_Motility_Pct,Sperm_Serum_DHA_Ratio,-0.315,0.129,0.0149,0.358,0.289,2e-05,2.01
+Prog_Motility_Pct,InhibinB_to_FSH,0.098,0.108,0.3632,0.358,0.289,2e-05,2.01
+Prog_Motility_Pct,Log_Seminal_AMH,0.29,0.106,0.006,0.358,0.289,2e-05,2.01
+Prog_Motility_Pct,FAI_T_to_SHBG,0.065,0.086,0.4487,0.358,0.289,2e-05,2.01

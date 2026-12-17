@@ -1,0 +1,33 @@
+# Large raw third-party datasets (automatically downloaded via src/01_fetch_audit_data.py)
+data/raw/
+
+# Unpublished manuscript files, Word documents, and manuscript assembly scripts (kept locally only)
+manuscript/
+*.docx
+src/10_*.py
+src/11_*.py
+
+# Iterative exploratory segmentation prototypes kept locally only
+src/archive_prototypes/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment folders
+.venv/
+venv/
+env/
+.conda/
+
+# Microsoft Office temporary lock files
+~$*.xlsx
+~$*.pptx
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak

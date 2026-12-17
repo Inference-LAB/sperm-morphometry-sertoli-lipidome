@@ -1,0 +1,15 @@
+Cohort,Subgroup,Total_N,QC_Pass_N,QC_Pass_Pct,Omnibus_p
+HuSHeM,01_Normal,54,44,81.5,0.2455
+HuSHeM,02_Tapered,53,49,92.5,0.2455
+HuSHeM,03_Pyriform,57,47,82.5,0.2455
+HuSHeM,04_Amorphous,52,41,78.8,0.2455
+SMIDS,Abnormal_Sperm,1005,683,68.0,0.1493
+SMIDS,Normal_Sperm,1021,725,71.0,0.1493
+MHSMA,y_acrosome=0,1086,859,79.1,0.8171
+MHSMA,y_acrosome=1,454,356,78.4,0.8171
+MHSMA,y_head=0,1122,901,80.3,0.0318
+MHSMA,y_head=1,418,314,75.1,0.0318
+MHSMA,y_vacuole=0,1301,1043,80.2,0.0056
+MHSMA,y_vacuole=1,239,172,72.0,0.0056
+MHSMA,y_tail=0,1471,1164,79.1,0.3751
+MHSMA,y_tail=1,69,51,73.9,0.3751

@@ -1,0 +1,21 @@
+Target_Compartment,Anatomical_Block,OOF_AUROC,CI95,Official_Test_AUROC
+y_acrosome,Contour_Symmetric_EFA,0.644,"[0.609, 0.680]",0.673
+y_acrosome,Asymmetry_Neck_Basal,0.539,"[0.501, 0.573]",0.481
+y_acrosome,Acrosome_Nucleus_Polarity,0.61,"[0.573, 0.645]",0.595
+y_acrosome,Interior_Vacuole_Texture,0.606,"[0.570, 0.642]",0.584
+y_acrosome,All_Blocks_Combined,0.635,"[0.599, 0.672]",0.642
+y_head,Contour_Symmetric_EFA,0.59,"[0.551, 0.631]",0.656
+y_head,Asymmetry_Neck_Basal,0.531,"[0.493, 0.564]",0.541
+y_head,Acrosome_Nucleus_Polarity,0.608,"[0.572, 0.649]",0.554
+y_head,Interior_Vacuole_Texture,0.593,"[0.555, 0.631]",0.578
+y_head,All_Blocks_Combined,0.627,"[0.592, 0.665]",0.643
+y_vacuole,Contour_Symmetric_EFA,0.628,"[0.585, 0.668]",0.667
+y_vacuole,Asymmetry_Neck_Basal,0.534,"[0.490, 0.578]",0.593
+y_vacuole,Acrosome_Nucleus_Polarity,0.788,"[0.745, 0.830]",0.849
+y_vacuole,Interior_Vacuole_Texture,0.757,"[0.719, 0.793]",0.819
+y_vacuole,All_Blocks_Combined,0.808,"[0.774, 0.842]",0.86
+y_tail,Contour_Symmetric_EFA,0.598,"[0.517, 0.682]",0.561
+y_tail,Asymmetry_Neck_Basal,0.537,"[0.449, 0.623]",0.492
+y_tail,Acrosome_Nucleus_Polarity,0.58,"[0.485, 0.658]",0.58
+y_tail,Interior_Vacuole_Texture,0.661,"[0.568, 0.737]",0.545
+y_tail,All_Blocks_Combined,0.613,"[0.527, 0.690]",0.429

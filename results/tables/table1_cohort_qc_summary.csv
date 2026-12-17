@@ -1,0 +1,4 @@
+Cohort,Total_N,Seg_OK_N,QC_Pass_N,QC_Pass_Pct,QC_Strict_N,Tail_Polarity_Pct,Tail_vs_Intensity_Agree_Pct,Runtime_s
+HuSHeM,216,216,181,83.8,175,97.79,90.96,9.71
+MHSMA,1540,1540,1215,78.9,1059,97.45,50.93,79.65
+SMIDS,2026,2026,1408,69.5,1341,99.15,86.17,117.77

@@ -1,0 +1,23 @@
+Domain,Feature,Col,Normal_Med_IQR,Abnormal_Med_IQR,Cliffs_Delta,Cliffs_Delta_StrictQC,Univariate_AUROC,MWU_p,FDR_q
+Global_Linear,Aspect Ratio (L/W),aspect_ratio,1.657 (1.504-1.820),2.482 (2.091-2.926),0.821,0.812,0.91,2.0391866375061845e-156,4.486210602513606e-155
+Global_Linear,Circularity (4pi*A/P^2),circularity,0.814 (0.774-0.846),0.650 (0.576-0.727),-0.81,-0.798,0.905,2.6487011829322417e-152,2.913571301225466e-151
+EFA_Symmetry,EFA a3 (Equatorial Trefoil),efa_a3,0.067 (0.052-0.080),0.115 (0.096-0.134),0.775,0.769,0.887,1.2954926310247674e-139,9.500279294181629e-139
+EFA_Symmetry,Symmetric Harmonic Energy (n=2..6),sym_shape_energy_n2_6,0.005 (0.003-0.006),0.012 (0.008-0.016),0.764,0.754,0.882,1.0011622743463106e-135,5.506392508904708e-135
+Global_Linear,Solidity,solidity,0.968 (0.961-0.972),0.946 (0.916-0.961),-0.644,-0.624,0.822,4.091306955422286e-97,1.800175060385806e-96
+Interior_Zone,Anterior-Posterior Intensity Diff (Z),ant_post_z_diff,12.307 (6.908-16.488),4.920 (0.617-10.470),-0.458,-0.453,0.729,4.151366768749931e-50,1.5221678152083083e-49
+Asymmetry_Chiral,Midline Lateral Deviation (RMS/W),midline_dev_rms,0.010 (0.008-0.014),0.016 (0.011-0.023),0.446,0.424,0.723,1.429424729759581e-47,4.49247772210154e-47
+Tapering_AP,"AP Position of Max Width (s in [-1,1])",s_at_max_width,0.100 (-0.050-0.200),0.250 (0.050-0.400),0.345,0.313,0.673,2.67716854139353e-29,7.362213488832208e-29
+EFA_Symmetry,EFA d2 (Lateral Tapering Harmonic),efa_d2,0.033 (0.013-0.056),0.063 (0.025-0.093),0.313,0.299,0.656,3.388047110988337e-24,8.28189293797149e-24
+Tapering_AP,Pyriform Tapering Index (log2 W_ant/W_post),pyriform_tapering_idx,0.164 (0.064-0.285),0.323 (0.110-0.505),0.298,0.288,0.649,4.37516809310158e-22,9.625369804823475e-22
+Tapering_AP,Anterior Width Ratio W(+0.6)/W_max,ant_width_ratio,0.901 (0.861-0.930),0.937 (0.875-0.976),0.281,0.249,0.64,8.342349158064085e-20,1.668469831612817e-19
+Asymmetry_Chiral,BAI Low-Order Bending (n=1..3),bai_low_n1_3,0.015 (0.010-0.021),0.021 (0.013-0.032),0.279,0.248,0.64,1.3001124253770972e-19,2.3835394465246785e-19
+Global_Size,Head Area (px^2),area_px,1138.000 (1005.000-1285.000),1273.000 (1064.000-1502.000),0.267,0.232,0.633,4.99417102629808e-18,8.451674044504443e-18
+Asymmetry_Chiral,Bilateral Asymmetry Index (BAI Total),bai_total,0.021 (0.017-0.028),0.026 (0.019-0.039),0.243,0.208,0.621,3.1477652581496663e-15,4.946488262806619e-15
+Interior_Zone,Interior Intensity CV,int_cv,0.300 (0.270-0.339),0.325 (0.286-0.372),0.214,0.222,0.607,3.778129981728076e-12,5.541257306534511e-12
+Asymmetry_Chiral,Basal Neck Offset (/W),basal_neck_offset_norm,0.012 (0.006-0.019),0.016 (0.007-0.030),0.203,0.178,0.601,4.513373807569318e-11,6.205888985407812e-11
+Tapering_AP,Anterior Mass Shift,anterior_centroid_shift,0.045 (0.023-0.067),0.059 (0.025-0.088),0.181,0.175,0.591,3.95717422690247e-09,5.121048999520844e-09
+Tapering_AP,Posterior Width Ratio W(-0.6)/W_max,post_width_ratio,0.770 (0.711-0.822),0.726 (0.638-0.816),-0.176,-0.19,0.588,1.1554464226939183e-08,1.4122122944036778e-08
+Asymmetry_Chiral,Anterior-Posterior Lateral Skew,anterior_lateral_skew,0.013 (0.006-0.022),0.017 (0.008-0.029),0.168,0.144,0.584,4.921897426191902e-08,5.6990391250643076e-08
+Interior_Zone,Top-Hat Bright Crater P95 (Z),vac_tophat_p95_z,1.070 (0.748-1.519),1.289 (0.838-1.821),0.161,0.144,0.58,1.8197621992156993e-07,2.0017384191372693e-07
+EFA_Symmetry,EFA a2 (Longitudinal Asymmetry),efa_a2,-0.015 (-0.026--0.004),-0.012 (-0.023--0.000),0.12,0.111,0.56,9.919562225992326e-05,0.00010391922331991961
+Asymmetry_Chiral,BAI Mid-Order Surface (n=4..12),bai_mid_n4_12,0.014 (0.011-0.018),0.014 (0.011-0.021),0.06,0.028,0.53,0.05022847482711623,0.05022847482711623

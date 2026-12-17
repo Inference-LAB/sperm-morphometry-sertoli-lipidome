@@ -1,0 +1,111 @@
+Subgroup,Subgroup_N,Control_N,Domain,Feature,Col,Ctrl_Med,Grp_Med,Cliffs_Delta,MWU_p,FDR_q
+Pure_Acrosome (A1H0V0T0),149,649,Contour_Global,Head Area (px^2),area_px,1082.0,1012.0,-0.203,0.00011041647370355154,0.0013495346785989634
+Pure_Acrosome (A1H0V0T0),149,649,Contour_Global,Aspect Ratio (L/W),aspect_ratio,1.556,1.539,0.006,0.9058864304437558,0.940070824045407
+Pure_Acrosome (A1H0V0T0),149,649,Contour_Global,Circularity,circularity,0.726,0.738,0.066,0.21120137634309577,0.39327870149274946
+Pure_Acrosome (A1H0V0T0),149,649,Contour_EFA,Pyriform Tapering Index,pyriform_tapering_idx,0.18,0.222,0.056,0.29034781203873683,0.4696802841803096
+Pure_Acrosome (A1H0V0T0),149,649,Contour_EFA,Anterior Area Fraction,anterior_area_frac,0.534,0.54,0.051,0.328880006064332,0.5168114381010931
+Pure_Acrosome (A1H0V0T0),149,649,Contour_EFA,Symmetric EFA Energy (n=2..6),sym_shape_energy_n2_6,0.007,0.006,-0.045,0.3917931180408264,0.5746299064598788
+Pure_Acrosome (A1H0V0T0),149,649,Contour_EFA,EFA a2 (AP Tapering),efa_a2,-0.001,-0.007,-0.077,0.14403933412844908,0.3046985914255654
+Pure_Acrosome (A1H0V0T0),149,649,Asymmetry_Neck,Bilateral Asymmetry Index (BAI),bai_total,0.061,0.057,-0.05,0.33684823234906225,0.5218775430760119
+Pure_Acrosome (A1H0V0T0),149,649,Asymmetry_Neck,Basal Neck Offset (/W),basal_neck_offset_norm,0.036,0.033,-0.049,0.35499570140243364,0.5414622285197127
+Pure_Acrosome (A1H0V0T0),149,649,Asymmetry_Neck,Midline Curvature (RMS/W),midline_dev_rms,0.029,0.027,-0.044,0.3992447702941845,0.5778542727942144
+Pure_Acrosome (A1H0V0T0),149,649,Acrosome_Zone,Anterior-Posterior Intensity Diff (Z),ant_post_z_diff,-0.915,-0.262,0.024,0.6407793838542251,0.7661492633039648
+Pure_Acrosome (A1H0V0T0),149,649,Acrosome_Zone,AP Raw Contrast Ratio,ant_post_raw_contrast,-0.008,-0.002,0.026,0.6242322503106805,0.7545664564195039
+Pure_Acrosome (A1H0V0T0),149,649,Acrosome_Zone,Anterior Zone Intensity (Z),ant_mean_z,-7.713,-8.252,-0.056,0.28819571696241464,0.4696802841803096
+Pure_Acrosome (A1H0V0T0),149,649,Acrosome_Zone,Anterior P90 Brightness (Z),ant_p90_z,-1.132,-1.244,0.021,0.6827765003643371,0.7957810568950753
+Pure_Acrosome (A1H0V0T0),149,649,Acrosome_Zone,Posterior P10 Darkness (Z),post_p10_z,-18.228,-19.336,-0.057,0.2786445742682595,0.46440762378043254
+Pure_Acrosome (A1H0V0T0),149,649,Vacuole_Interior,White Top-Hat Crater P95 (Z),vac_tophat_p95_z,1.722,1.996,0.192,0.00025497680875081726,0.0025497680875081726
+Pure_Acrosome (A1H0V0T0),149,649,Vacuole_Interior,White Top-Hat Crater Area Frac,vac_tophat_frac,0.005,0.014,0.207,6.205244185742544e-05,0.0008532210755395998
+Pure_Acrosome (A1H0V0T0),149,649,Vacuole_Interior,Interior Bright Inclusion Frac,vac_bright_frac,0.0,0.0,0.07,0.10616943726563885,0.25273017577647233
+Pure_Acrosome (A1H0V0T0),149,649,Vacuole_Interior,Interior Intensity CV,int_cv,0.154,0.158,0.083,0.112061733380427,0.2568081389968119
+Pure_Acrosome (A1H0V0T0),149,649,Vacuole_Interior,Interior IQR (Z),int_iqr_z,11.486,11.848,0.021,0.687265458227565,0.7957810568950753
+Pure_Acrosome (A1H0V0T0),149,649,Vacuole_Interior,Interior Laplacian Sharpness (Z),int_lap_rms,3.782,4.135,0.202,0.00012319734484714608,0.001355170793318607
+Pure_Acrosome (A1H0V0T0),149,649,Vacuole_Interior,Interior Intensity Entropy (bits),int_entropy,2.976,2.971,0.012,0.8228768350872439,0.8620614462818744
+Pure_Head (A0H1V0T0),100,649,Contour_Global,Head Area (px^2),area_px,1082.0,1007.5,-0.111,0.0727840196639572,0.2001560540758823
+Pure_Head (A0H1V0T0),100,649,Contour_Global,Aspect Ratio (L/W),aspect_ratio,1.556,1.52,-0.062,0.31719359975119166,0.5056709561250882
+Pure_Head (A0H1V0T0),100,649,Contour_Global,Circularity,circularity,0.726,0.753,0.136,0.0284590983357527,0.12578892215886597
+Pure_Head (A0H1V0T0),100,649,Contour_EFA,Pyriform Tapering Index,pyriform_tapering_idx,0.18,0.105,-0.039,0.5294512681312562,0.6933290416004545
+Pure_Head (A0H1V0T0),100,649,Contour_EFA,Anterior Area Fraction,anterior_area_frac,0.534,0.525,-0.023,0.7133015846409132,0.8088987042319634
+Pure_Head (A0H1V0T0),100,649,Contour_EFA,Symmetric EFA Energy (n=2..6),sym_shape_energy_n2_6,0.007,0.006,-0.069,0.26808207060695355,0.4536773502579214
+Pure_Head (A0H1V0T0),100,649,Contour_EFA,EFA a2 (AP Tapering),efa_a2,-0.001,0.001,0.016,0.7979843585022532,0.8499391711707893
+Pure_Head (A0H1V0T0),100,649,Asymmetry_Neck,Bilateral Asymmetry Index (BAI),bai_total,0.061,0.055,-0.121,0.051047605333374664,0.1811366640861682
+Pure_Head (A0H1V0T0),100,649,Asymmetry_Neck,Basal Neck Offset (/W),basal_neck_offset_norm,0.036,0.036,-0.024,0.7031439717077899,0.8056858009151759
+Pure_Head (A0H1V0T0),100,649,Asymmetry_Neck,Midline Curvature (RMS/W),midline_dev_rms,0.029,0.026,-0.118,0.05789897314417677,0.19552999948231423
+Pure_Head (A0H1V0T0),100,649,Acrosome_Zone,Anterior-Posterior Intensity Diff (Z),ant_post_z_diff,-0.915,-0.188,0.08,0.19577406561474964,0.39095621555030663
+Pure_Head (A0H1V0T0),100,649,Acrosome_Zone,AP Raw Contrast Ratio,ant_post_raw_contrast,-0.008,-0.002,0.076,0.2180909162823429,0.39327870149274946
+Pure_Head (A0H1V0T0),100,649,Acrosome_Zone,Anterior Zone Intensity (Z),ant_mean_z,-7.713,-7.626,0.032,0.6095808385800301,0.7514240306755033
+Pure_Head (A0H1V0T0),100,649,Acrosome_Zone,Anterior P90 Brightness (Z),ant_p90_z,-1.132,0.131,0.096,0.12092962433814053,0.27147466688154
+Pure_Head (A0H1V0T0),100,649,Acrosome_Zone,Posterior P10 Darkness (Z),post_p10_z,-18.228,-18.956,-0.071,0.25149930233352147,0.43226442588574004
+Pure_Head (A0H1V0T0),100,649,Vacuole_Interior,White Top-Hat Crater P95 (Z),vac_tophat_p95_z,1.722,1.794,0.105,0.08934806312965993,0.22856481265726958
+Pure_Head (A0H1V0T0),100,649,Vacuole_Interior,White Top-Hat Crater Area Frac,vac_tophat_frac,0.005,0.007,0.104,0.08872891142602425,0.22856481265726958
+Pure_Head (A0H1V0T0),100,649,Vacuole_Interior,Interior Bright Inclusion Frac,vac_bright_frac,0.0,0.0,0.017,0.7313780391332848,0.820934533721034
+Pure_Head (A0H1V0T0),100,649,Vacuole_Interior,Interior Intensity CV,int_cv,0.154,0.162,0.124,0.04558218647336949,0.17289794869209119
+Pure_Head (A0H1V0T0),100,649,Vacuole_Interior,Interior IQR (Z),int_iqr_z,11.486,12.44,0.095,0.12441964283213328,0.27372321423069323
+Pure_Head (A0H1V0T0),100,649,Vacuole_Interior,Interior Laplacian Sharpness (Z),int_lap_rms,3.782,4.04,0.145,0.019112419979937505,0.10011267608538693
+Pure_Head (A0H1V0T0),100,649,Vacuole_Interior,Interior Intensity Entropy (bits),int_entropy,2.976,3.036,0.103,0.09629298591187399,0.23538285445124751
+Pure_Vacuole (A0H0V1T0),44,649,Contour_Global,Head Area (px^2),area_px,1082.0,924.0,-0.371,3.7646113819391004e-05,0.0006901787533555017
+Pure_Vacuole (A0H0V1T0),44,649,Contour_Global,Aspect Ratio (L/W),aspect_ratio,1.556,1.588,-0.003,0.9723767045196456,0.9812975917170735
+Pure_Vacuole (A0H0V1T0),44,649,Contour_Global,Circularity,circularity,0.726,0.757,0.245,0.00657410058948859,0.04017505915798583
+Pure_Vacuole (A0H0V1T0),44,649,Contour_EFA,Pyriform Tapering Index,pyriform_tapering_idx,0.18,0.151,-0.07,0.4353359191755565,0.613935270632195
+Pure_Vacuole (A0H0V1T0),44,649,Contour_EFA,Anterior Area Fraction,anterior_area_frac,0.534,0.535,-0.054,0.5493163031949877,0.7026138761796354
+Pure_Vacuole (A0H0V1T0),44,649,Contour_EFA,Symmetric EFA Energy (n=2..6),sym_shape_energy_n2_6,0.007,0.006,-0.115,0.2025864026033407,0.39095621555030663
+Pure_Vacuole (A0H0V1T0),44,649,Contour_EFA,EFA a2 (AP Tapering),efa_a2,-0.001,0.002,0.028,0.7564910148286084,0.8321401163114692
+Pure_Vacuole (A0H0V1T0),44,649,Asymmetry_Neck,Bilateral Asymmetry Index (BAI),bai_total,0.061,0.05,-0.165,0.06669768561377983,0.19680650078326714
+Pure_Vacuole (A0H0V1T0),44,649,Asymmetry_Neck,Basal Neck Offset (/W),basal_neck_offset_norm,0.036,0.034,-0.052,0.5644674426166105,0.7136506489488137
+Pure_Vacuole (A0H0V1T0),44,649,Asymmetry_Neck,Midline Curvature (RMS/W),midline_dev_rms,0.029,0.027,-0.133,0.13917499346746356,0.30018135845923516
+Pure_Vacuole (A0H0V1T0),44,649,Acrosome_Zone,Anterior-Posterior Intensity Diff (Z),ant_post_z_diff,-0.915,-1.171,0.059,0.5125891027714395,0.6832000062147862
+Pure_Vacuole (A0H0V1T0),44,649,Acrosome_Zone,AP Raw Contrast Ratio,ant_post_raw_contrast,-0.008,-0.01,0.063,0.4873705295405345,0.6701344781182349
+Pure_Vacuole (A0H0V1T0),44,649,Acrosome_Zone,Anterior Zone Intensity (Z),ant_mean_z,-7.713,-5.802,0.364,5.1587702404132205e-05,0.0008106638949220776
+Pure_Vacuole (A0H0V1T0),44,649,Acrosome_Zone,Anterior P90 Brightness (Z),ant_p90_z,-1.132,-0.24,0.177,0.04894120771201014,0.1794510949440372
+Pure_Vacuole (A0H0V1T0),44,649,Acrosome_Zone,Posterior P10 Darkness (Z),post_p10_z,-18.228,-15.116,0.278,0.001988322415162517,0.013669716604242306
+Pure_Vacuole (A0H0V1T0),44,649,Vacuole_Interior,White Top-Hat Crater P95 (Z),vac_tophat_p95_z,1.722,2.324,0.416,3.89062334853131e-06,8.559371366768882e-05
+Pure_Vacuole (A0H0V1T0),44,649,Vacuole_Interior,White Top-Hat Crater Area Frac,vac_tophat_frac,0.005,0.025,0.309,0.0004717702878980344,0.0043245609723986484
+Pure_Vacuole (A0H0V1T0),44,649,Vacuole_Interior,Interior Bright Inclusion Frac,vac_bright_frac,0.0,0.0,0.087,0.23676412957457282,0.41339768655877795
+Pure_Vacuole (A0H0V1T0),44,649,Vacuole_Interior,Interior Intensity CV,int_cv,0.154,0.137,-0.235,0.008943976009719157,0.05178091374047933
+Pure_Vacuole (A0H0V1T0),44,649,Vacuole_Interior,Interior IQR (Z),int_iqr_z,11.486,10.322,-0.127,0.15865336575445088,0.32928057043376596
+Pure_Vacuole (A0H0V1T0),44,649,Vacuole_Interior,Interior Laplacian Sharpness (Z),int_lap_rms,3.782,4.094,0.203,0.024300202989062776,0.12150101494531387
+Pure_Vacuole (A0H0V1T0),44,649,Vacuole_Interior,Interior Intensity Entropy (bits),int_entropy,2.976,2.886,-0.15,0.09470729660479442,0.23538285445124751
+Acrosome+Head (A1H1V0T0),105,649,Contour_Global,Head Area (px^2),area_px,1082.0,894.0,-0.344,1.505941541832316e-08,8.282678480077738e-07
+Acrosome+Head (A1H1V0T0),105,649,Contour_Global,Aspect Ratio (L/W),aspect_ratio,1.556,1.579,0.078,0.19858028149978058,0.39095621555030663
+Acrosome+Head (A1H1V0T0),105,649,Contour_Global,Circularity,circularity,0.726,0.727,0.019,0.7513849454156323,0.8321401163114692
+Acrosome+Head (A1H1V0T0),105,649,Contour_EFA,Pyriform Tapering Index,pyriform_tapering_idx,0.18,0.158,-0.04,0.5155054592347932,0.6832000062147862
+Acrosome+Head (A1H1V0T0),105,649,Contour_EFA,Anterior Area Fraction,anterior_area_frac,0.534,0.527,-0.05,0.4149487428917159,0.592783918416737
+Acrosome+Head (A1H1V0T0),105,649,Contour_EFA,Symmetric EFA Energy (n=2..6),sym_shape_energy_n2_6,0.007,0.007,-0.031,0.6148014796435937,0.7514240306755033
+Acrosome+Head (A1H1V0T0),105,649,Contour_EFA,EFA a2 (AP Tapering),efa_a2,-0.001,-0.009,-0.126,0.038324894265296595,0.15056208461366521
+Acrosome+Head (A1H1V0T0),105,649,Asymmetry_Neck,Bilateral Asymmetry Index (BAI),bai_total,0.061,0.053,-0.115,0.05865899984469427,0.19552999948231423
+Acrosome+Head (A1H1V0T0),105,649,Asymmetry_Neck,Basal Neck Offset (/W),basal_neck_offset_norm,0.036,0.029,-0.078,0.1992556512421263,0.39095621555030663
+Acrosome+Head (A1H1V0T0),105,649,Asymmetry_Neck,Midline Curvature (RMS/W),midline_dev_rms,0.029,0.026,-0.054,0.3703232235365215,0.5504804674191536
+Acrosome+Head (A1H1V0T0),105,649,Acrosome_Zone,Anterior-Posterior Intensity Diff (Z),ant_post_z_diff,-0.915,-0.416,0.004,0.9472473835060845,0.9647890017191602
+Acrosome+Head (A1H1V0T0),105,649,Acrosome_Zone,AP Raw Contrast Ratio,ant_post_raw_contrast,-0.008,-0.004,0.0,0.9992293270091384,0.9992293270091384
+Acrosome+Head (A1H1V0T0),105,649,Acrosome_Zone,Anterior Zone Intensity (Z),ant_mean_z,-7.713,-8.58,-0.075,0.21561298450814292,0.39327870149274946
+Acrosome+Head (A1H1V0T0),105,649,Acrosome_Zone,Anterior P90 Brightness (Z),ant_p90_z,-1.132,-0.706,0.056,0.35933402438126394,0.5414622285197127
+Acrosome+Head (A1H1V0T0),105,649,Acrosome_Zone,Posterior P10 Darkness (Z),post_p10_z,-18.228,-18.544,-0.015,0.8035788527432917,0.8499391711707893
+Acrosome+Head (A1H1V0T0),105,649,Vacuole_Interior,White Top-Hat Crater P95 (Z),vac_tophat_p95_z,1.722,2.283,0.335,3.559907788527614e-08,1.3052995224601252e-06
+Acrosome+Head (A1H1V0T0),105,649,Vacuole_Interior,White Top-Hat Crater Area Frac,vac_tophat_frac,0.005,0.024,0.282,2.3653530233516324e-06,6.50472081421699e-05
+Acrosome+Head (A1H1V0T0),105,649,Vacuole_Interior,Interior Bright Inclusion Frac,vac_bright_frac,0.0,0.0,0.059,0.23498255595774564,0.41339768655877795
+Acrosome+Head (A1H1V0T0),105,649,Vacuole_Interior,Interior Intensity CV,int_cv,0.154,0.162,0.151,0.012928525698345916,0.07110689134090253
+Acrosome+Head (A1H1V0T0),105,649,Vacuole_Interior,Interior IQR (Z),int_iqr_z,11.486,12.009,0.076,0.21064254082571254,0.39327870149274946
+Acrosome+Head (A1H1V0T0),105,649,Vacuole_Interior,Interior Laplacian Sharpness (Z),int_lap_rms,3.782,4.391,0.36,3.201077207825431e-09,3.5211849286079743e-07
+Acrosome+Head (A1H1V0T0),105,649,Vacuole_Interior,Interior Intensity Entropy (bits),int_entropy,2.976,3.028,0.113,0.06297770741916811,0.19680650078326714
+Tail_Defect (T1_Any),51,649,Contour_Global,Head Area (px^2),area_px,1082.0,1117.0,0.064,0.4475938668264948,0.6232319664672713
+Tail_Defect (T1_Any),51,649,Contour_Global,Aspect Ratio (L/W),aspect_ratio,1.556,1.661,0.184,0.028588391399742265,0.12578892215886597
+Tail_Defect (T1_Any),51,649,Contour_Global,Circularity,circularity,0.726,0.689,-0.263,0.0017687734879156933,0.013504286909175663
+Tail_Defect (T1_Any),51,649,Contour_EFA,Pyriform Tapering Index,pyriform_tapering_idx,0.18,0.253,0.153,0.06873032907240491,0.19680650078326714
+Tail_Defect (T1_Any),51,649,Contour_EFA,Anterior Area Fraction,anterior_area_frac,0.534,0.549,0.152,0.0697768502777038,0.19680650078326714
+Tail_Defect (T1_Any),51,649,Contour_EFA,Symmetric EFA Energy (n=2..6),sym_shape_energy_n2_6,0.007,0.009,0.262,0.0018414936694330448,0.013504286909175663
+Tail_Defect (T1_Any),51,649,Contour_EFA,EFA a2 (AP Tapering),efa_a2,-0.001,-0.003,-0.023,0.7874032445335236,0.8499391711707893
+Tail_Defect (T1_Any),51,649,Asymmetry_Neck,Bilateral Asymmetry Index (BAI),bai_total,0.061,0.06,0.022,0.795160027698876,0.8499391711707893
+Tail_Defect (T1_Any),51,649,Asymmetry_Neck,Basal Neck Offset (/W),basal_neck_offset_norm,0.036,0.037,0.034,0.6829201262785896,0.7957810568950753
+Tail_Defect (T1_Any),51,649,Asymmetry_Neck,Midline Curvature (RMS/W),midline_dev_rms,0.029,0.03,0.135,0.10798471146812907,0.25273017577647233
+Tail_Defect (T1_Any),51,649,Acrosome_Zone,Anterior-Posterior Intensity Diff (Z),ant_post_z_diff,-0.915,-1.702,-0.052,0.5400598949457477,0.6989010405180265
+Tail_Defect (T1_Any),51,649,Acrosome_Zone,AP Raw Contrast Ratio,ant_post_raw_contrast,-0.008,-0.014,-0.048,0.570920519159051,0.7136506489488137
+Tail_Defect (T1_Any),51,649,Acrosome_Zone,Anterior Zone Intensity (Z),ant_mean_z,-7.713,-7.006,0.181,0.031193408951712746,0.1275439182906857
+Tail_Defect (T1_Any),51,649,Acrosome_Zone,Anterior P90 Brightness (Z),ant_p90_z,-1.132,3.161,0.268,0.0014431996700598692,0.0122116895158912
+Tail_Defect (T1_Any),51,649,Acrosome_Zone,Posterior P10 Darkness (Z),post_p10_z,-18.228,-14.565,0.238,0.0046984978402159205,0.030402044848455958
+Tail_Defect (T1_Any),51,649,Vacuole_Interior,White Top-Hat Crater P95 (Z),vac_tophat_p95_z,1.722,2.088,0.185,0.027483702534933544,0.12578892215886597
+Tail_Defect (T1_Any),51,649,Vacuole_Interior,White Top-Hat Crater Area Frac,vac_tophat_frac,0.005,0.013,0.154,0.060907674904965986,0.19680650078326714
+Tail_Defect (T1_Any),51,649,Vacuole_Interior,Interior Bright Inclusion Frac,vac_bright_frac,0.0,0.0,0.006,0.9264811461000774,0.9524572530000794
+Tail_Defect (T1_Any),51,649,Vacuole_Interior,Interior Intensity CV,int_cv,0.154,0.157,0.055,0.510981477589141,0.6832000062147862
+Tail_Defect (T1_Any),51,649,Vacuole_Interior,Interior IQR (Z),int_iqr_z,11.486,12.755,0.154,0.06775079495478793,0.19680650078326714
+Tail_Defect (T1_Any),51,649,Vacuole_Interior,Interior Laplacian Sharpness (Z),int_lap_rms,3.782,4.206,0.181,0.031306234489531945,0.1275439182906857
+Tail_Defect (T1_Any),51,649,Vacuole_Interior,Interior Intensity Entropy (bits),int_entropy,2.976,2.997,0.145,0.08552223420217009,0.22856481265726958
