@@ -1,0 +1,5 @@
+Species_Rig,Isolated_ROIs,QC_Pass_N,Tail_Anchored_Pct,GrabCut_Dice_Med,GrabCut_IoU_Med,Rot15_ICC_AR,Rot15_ICC_PTI,H20_vs_H10_r_BAI
+"Bos taurus (Bull, Rig A)",1053,1029,99.51,0.895,0.81,0.582,0.51,0.999869
+"Canis lupus familiaris (Dog, Rig A)",595,592,99.66,0.881,0.787,0.659,0.724,0.999893
+"Sus scrofa (Boar, Rig B)",3010,1215,100.0,0.599,0.428,0.935,0.678,0.99973
+"Bos taurus (Bull, Rig B)",2596,1354,100.0,0.669,0.503,0.833,0.85,0.999638

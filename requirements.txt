@@ -7,6 +7,8 @@ statsmodels==0.14.6
 opencv-python-headless==5.0.0.93
 scikit-image==0.26.0
 pyefd==1.8.0
+openpyxl==3.1.5
+Pillow==12.1.0
 matplotlib==3.10.8
 seaborn==0.13.2
 requests==2.32.5

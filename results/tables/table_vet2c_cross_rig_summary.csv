@@ -1,0 +1,2 @@
+Bull_RigA_N,Dog_RigA_N,Bull_RigB_N,Boar_RigB_N,RigA_Bull_Dog_F,RigA_R2,RigA_p,RigA_AUROC,RigB_Bull_Boar_F,RigB_R2,RigB_p,RigB_AUROC,PCA_3Species_PC1_Pct,PCA_3Species_PC2_Pct
+1029,592,1354,1215,244.31,0.1311,0.002,0.9119,255.32,0.0905,0.002,0.858,62.01,19.84

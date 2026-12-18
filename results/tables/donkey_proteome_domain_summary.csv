@@ -1,0 +1,13 @@
+Dataset,Functional_Axis,Total_Quantified,Sig_P_lt_005,UP_HighMotility,DOWN_HighMotility,Mean_log2FC_HSM_vs_LSM_all,Median_log2FC_sig
+Equus_asinus_Sperm_2805,Axoneme_Flagellar_Motility,109,4,3,1,0.004,0.186
+Equus_asinus_Sperm_2805,Chromatin_Nuclear_Packaging,18,1,1,0,-0.257,0.24
+Equus_asinus_Sperm_2805,Membrane_Lipid_Acrosome_Binder,403,28,26,2,-0.024,0.396
+Equus_asinus_Sperm_2805,Mitochondrial_Energy_Metabolism,223,5,4,1,0.068,0.355
+Equus_asinus_Sperm_2805,Other_Cellular,1914,99,73,26,-0.088,0.292
+Equus_asinus_Sperm_2805,Redox_Chaperone_Antioxidant,138,6,6,0,-0.142,0.295
+Equus_asinus_Seminal_491,Axoneme_Flagellar_Motility,7,0,0,0,-0.152,
+Equus_asinus_Seminal_491,Chromatin_Nuclear_Packaging,1,0,0,0,-0.931,
+Equus_asinus_Seminal_491,Membrane_Lipid_Acrosome_Binder,71,3,1,2,-0.145,-0.339
+Equus_asinus_Seminal_491,Mitochondrial_Energy_Metabolism,5,1,0,1,-0.27,-0.418
+Equus_asinus_Seminal_491,Other_Cellular,367,14,7,7,-0.075,-0.043
+Equus_asinus_Seminal_491,Redox_Chaperone_Antioxidant,40,2,2,0,-0.023,0.297

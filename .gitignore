@@ -1,14 +1,34 @@
-# Large raw third-party datasets (automatically downloaded via src/01_fetch_audit_data.py)
+# Large raw third-party datasets (automatically downloaded via src/01_fetch_audit_data.py & src/19_fetch_veterinary_datasets.py)
 data/raw/
 
-# Unpublished manuscript files, Word documents, and manuscript assembly scripts (kept locally only)
+# Unpublished manuscript files, Word documents, PDF previews, and manuscript assembly scripts (kept locally only)
 manuscript/
 *.docx
+*.pdf
 src/10_*.py
 src/11_*.py
+src/18_*.py
+src/25_*.py
+results/qc/therio_page_*.png
+results/figures/Theriogenology_Graphical_Abstract.png
 
-# Iterative exploratory segmentation prototypes kept locally only
+# Proprietary spreadsheets, execution logs, and unused intermediate comparative drafts
+JCR2026.xlsx
+logs/
+src/12_*.py
+src/14_*.py
+src/15_*.py
+src/16_*.py
+src/17_*.py
 src/archive_prototypes/
+results/tables/table_cbpb2*
+results/tables/table_cbpb3*
+results/tables/table_cbpb4*
+results/tables/table_cbpb5*
+results/figures/*cbpb*
+docs/cbpb_*.json
+data/processed/cross_order_morphospace_pca.csv
+data/processed/spermtree_species_means.csv
 
 # Python cache & bytecode
 __pycache__/

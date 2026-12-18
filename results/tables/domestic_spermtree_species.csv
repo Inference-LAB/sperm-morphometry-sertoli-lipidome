@@ -1,0 +1,23 @@
+Class,Genus_clean,Species_clean,Common_Domestic_Name,N_records,Head_length_um,Midpiece_length_um,Flagellum_length_um,Total_sperm_length_um,Flagellum_to_Head_Ratio,Record_Type
+Actinopterygii,Cyprinus,carpio,Common carp,1,1.75,0.7,30.69,32.44,17.537142857142857,SpermTree_Domestic_Species
+Actinopterygii,Oncorhynchus,mykiss,Farmed rainbow trout,5,2.3,0.5,33.93,36.0,14.75217391304348,SpermTree_Domestic_Species
+Actinopterygii,Oreochromis,niloticus,Nile tilapia,2,2.125,,26.0,28.0,12.235294117647058,SpermTree_Domestic_Species
+Actinopterygii,Salmo,salar,Farmed Atlantic salmon,2,,0.61,36.519999999999996,,,SpermTree_Domestic_Species
+Actinopterygii,Salmo,trutta,Farmed brown trout,1,,,34.15,37.4,,SpermTree_Domestic_Species
+Aves,Anas,platyrhynchos,Domestic duck,2,13.49,3.58,55.83,86.45,4.138621200889547,SpermTree_Domestic_Species
+Aves,Gallus,gallus,Domestic chicken,1,12.91,4.37,76.89,89.8,5.955848179705654,SpermTree_Domestic_Species
+Aves,Meleagris,gallopavo,Domestic turkey,2,9.1,5.199999999999999,67.4,80.95,7.406593406593408,SpermTree_Domestic_Species
+Mammalia,Bos,indicus,Zebu cattle,1,9.43,,,,,SpermTree_Domestic_Species
+Mammalia,Bos,taurus,Domestic cattle,3,9.2,12.315000000000001,62.3,62.515,6.771739130434783,SpermTree_Domestic_Species
+Mammalia,Bubalus,bubalis,Water buffalo,2,8.965,13.655,54.26,63.175,6.052426101505856,SpermTree_Domestic_Species
+Mammalia,Camelus,bactrianus,Bactrian camel,1,6.0,6.2,37.0,42.9,6.166666666666667,SpermTree_Domestic_Species
+Mammalia,Camelus,dromedarius,Dromedary camel,2,5.46,7.12,42.035,47.504999999999995,7.698717948717948,SpermTree_Domestic_Species
+Mammalia,Canis,familiaris,Domestic dog,4,5.75,10.6,51.4705,61.4,8.951391304347826,SpermTree_Domestic_Species
+Mammalia,Capra,hircus,Domestic goat,1,8.27,11.38,51.080000000000005,59.39,6.176541717049577,SpermTree_Domestic_Species
+Mammalia,Equus,asinus,Domestic donkey,3,5.74,9.9,57.199999999999996,64.1,9.965156794425086,SpermTree_Domestic_Species
+Mammalia,Equus,caballus,Domestic horse,2,6.705,9.8,53.599999999999994,60.6,7.994034302759134,SpermTree_Domestic_Species
+Mammalia,Felis,catus,Domestic cat,1,4.76,8.34,54.59,59.35,11.468487394957984,SpermTree_Domestic_Species
+Mammalia,Lama,glama,Llama,1,5.3,5.3,41.9,49.47,7.90566037735849,SpermTree_Domestic_Species
+Mammalia,Oryctolagus,cuniculus,Domestic rabbit,4,8.33,8.81,47.755,55.29,5.732893157262906,SpermTree_Domestic_Species
+Mammalia,Ovis,aries,Domestic sheep,2,6.99,12.135,56.5,55.445,8.082975679542203,SpermTree_Domestic_Species
+Mammalia,Sus,scrofa,Domestic swine,4,8.3,10.9,39.7,47.3,4.783132530120482,SpermTree_Domestic_Species

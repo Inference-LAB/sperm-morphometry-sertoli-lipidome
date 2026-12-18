@@ -1,0 +1,14 @@
+Table,Metric,"Sus scrofa (Boar, n=10)","Equus caballus (Stallion, n=8)","Bos taurus (Bull, n=16)"
+Semen_Baseline,N,10,8,16
+Semen_Baseline,Volume [ml],300 ± 82,56 ± 21,5.6 ± 2.1
+Semen_Baseline,Sperm concentration [106/ml],397 ± 189,232 ± 146,2087 ± 950
+Semen_Baseline,Total motility [%],70 ± 8,68 ± 17,70 ± 7
+Semen_Baseline,Morphology [% normal sperm],73 ± 13,62 ± 19,93 ± 8
+PLA2_and_Redox,Radical reduction capacity b [10−2/min],1.2 ± 0.4,0.0,4.6 ± 3.0
+PLA2_and_Redox,Radical reduction capacity (normalized) [pmol/(min*106 sp.)],4.2 ± 1.2,-,3.0 ± 2.4
+PLA2_and_Redox,Lipid hydrolysis [%/10 min],1.6 ± 0.6,1.6 ± 0.3,90 ± 27
+PLA2_and_Redox,Lipid hydrolysis (normalized) [pmol/(10 min*106 sp.)],6.3 ± 4.4,11.6 ± 6.2,63 ± 24
+PLA2_and_Redox,Protein concentration [mg/ml],45 ± 29,26 ± 17,91 ± 19
+PLA2_and_Redox,Protein concentration (normalized) [mg/106 sp.],0.15 ± 0.12,0.14 ± 0.13,0.06 ± 0.03
+PLA2_and_Redox,LPC or fLPC in sperm [% of all (PC+LPC+fLPC)],in rare cases,in rare cases,fLPC: 5.2 ± 13.5
+PLA2_and_Redox,LPC or fLPC in SF [% of all (PC+LPC+fLPC)],in rare cases,in rare cases,fLPC: 14.2 ± 10.4

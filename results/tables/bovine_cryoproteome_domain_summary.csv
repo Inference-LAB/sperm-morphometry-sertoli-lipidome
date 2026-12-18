@@ -1,0 +1,7 @@
+Dataset,Functional_Axis,Total_DAPs,Fresh_Enriched_LostInCryo,Cryo_Enriched_RetainedOrStress,Median_log2_Cryo_vs_Fresh,Top_Example_Genes
+Bos_taurus_Cryo_vs_Fresh_DAPs,Axoneme_Flagellar_Motility,3,1,2,2.17,"TEKT3, CFAP126, C4orf47"
+Bos_taurus_Cryo_vs_Fresh_DAPs,Chromatin_Nuclear_Packaging,1,1,0,-2.07,H1-4
+Bos_taurus_Cryo_vs_Fresh_DAPs,Membrane_Lipid_Acrosome_Binder,8,6,2,-2.53,"TMED10, TMED9, ACRV1, TMPRSS family"
+Bos_taurus_Cryo_vs_Fresh_DAPs,Mitochondrial_Energy_Metabolism,1,0,1,2.82,CYCT
+Bos_taurus_Cryo_vs_Fresh_DAPs,Other_Cellular,68,49,19,-2.325,"LOC113888750, SERPINB4, RPS3, TEX55"
+Bos_taurus_Cryo_vs_Fresh_DAPs,Redox_Chaperone_Antioxidant,3,2,1,-2.0,"SOD1, HSP90AB1, PRDX2"

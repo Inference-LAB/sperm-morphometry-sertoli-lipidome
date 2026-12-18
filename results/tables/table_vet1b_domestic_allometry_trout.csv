@@ -1,0 +1,8 @@
+Group,N_observations,Head_length_um,Head_width_um,Flagellum_length_um,Total_length_um,Head_Area_um2,Lf_to_Lh_Ratio,Stokes_Head_Drag_pN
+Salmo_trutta_C_T8C,8,3.242,2.178,34.154,37.396,19.982,10.576,3.6663
+Salmo_trutta_C_T13C,8,3.242,2.178,34.154,37.396,19.982,10.576,3.28
+Salmo_trutta_W_T8C,8,3.224,2.116,34.682,37.907,19.207,10.793,3.5913
+Salmo_trutta_W_T13C,8,3.224,2.116,34.682,37.907,19.207,10.793,3.015
+Domestic_Actinopterygii_SpermTree_Medians,5,2.125,,33.93,34.22,,14.752,
+Domestic_Aves_SpermTree_Medians,3,12.91,,67.4,86.45,,5.956,
+Domestic_Mammalia_SpermTree_Medians,14,6.848,,51.471,59.35,,7.699,

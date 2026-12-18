@@ -1,0 +1,30 @@
+Domain,Feature,Sumbawa_Median,Warmblood_Median,Ratio_Sumbawa_to_Warmblood,MWU_p,q_fdr
+Sperm_Quality,Curvilinear velocity,123.965,93.775,1.322,0.00216,0.02088
+Sperm_Quality,Average path velocity,77.55,72.915,1.064,0.13203,0.382887
+Sperm_Quality,Straight-line velocity,54.5,44.105,1.236,0.00433,0.025113999999999997
+Sperm_Quality,Linearity,0.45,0.55,0.818,0.19861,0.5231153846153845
+Sperm_Quality,Straightness,0.7,0.725,0.966,1.0,1.0
+Sperm_Quality,Wobble,0.645,0.745,0.866,0.01981,0.08207
+Sperm_Quality,Beat cross frequency,30.41,18.485,1.645,0.00433,0.025113999999999997
+Sperm_Quality,Amplitude of lateral head,4.825,4.89,0.987,1.0,1.0
+Sperm_Quality,Total motility,86.61,75.23,1.151,0.04113,0.13253
+Sperm_Quality,Progressive motility,73.995,52.56,1.408,0.00216,0.02088
+Sperm_Quality,Plasma membrane integrity,65.775,61.64,1.067,0.00866,0.04185666666666667
+Sperm_Quality,DNA fragmentation,79.53,77.785,1.022,0.48485,0.878790625
+Sperm_Quality,Acrosome integrity,74.225,69.265,1.072,0.33582,0.6956271428571429
+Sperm_Quality,Protamine integrity,76.01,74.04,1.027,0.04113,0.13253
+GCMS_Metabolite,Lactic acid,5358621.0,709689.0,7.551,0.00016,0.00464
+GCMS_Metabolite,Oxalic acid,817370.0,750725.0,1.089,0.64538,0.9850536842105263
+GCMS_Metabolite,Urea,207387.5,170409.0,1.217,0.40047,0.774242
+GCMS_Metabolite,Glycerol,55432184.0,54932202.0,1.009,1.0,1.0
+GCMS_Metabolite,Citric acid,370595.5,653960.0,0.567,0.2345,0.5231153846153845
+GCMS_Metabolite,D-Mannose,800641.0,1500167.0,0.534,0.64538,0.9850536842105263
+GCMS_Metabolite,N-Acetylgalactosamine,28520188.0,25550274.0,1.116,0.87848,1.0
+GCMS_Metabolite,Allose,7168966.5,6033805.5,1.188,0.79845,1.0
+GCMS_Metabolite,D-Glucose,2444507.0,3737678.5,0.654,0.57374,0.9787329411764707
+GCMS_Metabolite,Palmitic acid,315005.0,271261.0,1.161,0.2345,0.5231153846153845
+GCMS_Metabolite,Heptadecanoic acid,3095898.5,3021095.5,1.025,0.95913,1.0
+GCMS_Metabolite,Alpha-Lactose,5828879.0,9004534.0,0.647,0.7209,1.0
+GCMS_Metabolite,D-Maltose,45999288.0,44591322.5,1.032,1.0,1.0
+GCMS_Metabolite,Isomaltose,20321769.5,18734374.0,1.085,0.95913,1.0
+GCMS_Metabolite,beta-Lactose,14708098.5,19008191.5,0.774,0.87848,1.0
